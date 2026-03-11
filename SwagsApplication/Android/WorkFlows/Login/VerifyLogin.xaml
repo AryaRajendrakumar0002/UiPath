@@ -1,0 +1,158 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="VerifyLogin" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:uma="clr-namespace:UiPath.MobileAutomation.Activities;assembly=UiPath.MobileAutomation.Activities" xmlns:umm="clr-namespace:UiPath.MobileAutomation.Models;assembly=UiPath.MobileAutomation" xmlns:uta="clr-namespace:UiPath.Testing.Activities;assembly=UiPath.Testing.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="connection" Type="InArgument(uma:MobileDevice)" />
+  </x:Members>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>VerifyLogin_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.Testing</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.Testing.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.MobileAutomation.Activities</x:String>
+      <x:String>UiPath.MobileAutomation.Models</x:String>
+      <x:String>UiPath.MobileAutomation.Activities.Enums</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.MobileAutomation.Contracts.Target</x:String>
+      <x:String>UiPath.MobileAutomation.Enums</x:String>
+      <x:String>UiPath.MobileAutomation.Models.CV</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.Testing</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.MobileAutomation</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.MobileAutomation.Activities</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="VerifyLogin" sap:VirtualizedContainerService.HintSize="808.8000000000001,460.8" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uma:MobileDeviceConnection AppiumUrl="{x:Null}" CollectPageSource="{x:Null}" CollectScreenshot="{x:Null}" CvApiKey="{x:Null}" CvServer="{x:Null}" CvUseLocalServer="{x:Null}" LoggingEnabled="{x:Null}" LoggingFolderPath="{x:Null}" MirroringEnabled="{x:Null}" StartPage="{x:Null}" VideoRecordingEnabled="{x:Null}" VideoRecordingQuality="{x:Null}" Close="Never" DisplayName="Mobile Device Connection" sap:VirtualizedContainerService.HintSize="600.8,437.6" sap2010:WorkflowViewState.IdRef="MobileDeviceConnection_1" InputConnection="[connection]" SingleInstanceForDevelopment="True" UseExistingOpenConnection="True" VideoRecordingTimeLimit="600" WaitForPageUpdateDevelopment="True">
+      <uma:MobileDeviceConnection.Arguments>
+        <scg:Dictionary x:TypeArguments="x:String, Argument" />
+      </uma:MobileDeviceConnection.Arguments>
+      <uma:MobileDeviceConnection.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="UiPathScopeContext" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="567.2,309.6" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="x:Boolean" Name="Elementexists" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uta:VerifyControlAttribute KeepScreenshots="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" AlternativeVerificationTitle="Verify product page displayed" ContinueOnFailure="True" DisplayName="Verify Control Attribute" sap:VirtualizedContainerService.HintSize="533.6,249.6" sap2010:WorkflowViewState.IdRef="VerifyControlAttribute_2" Operator="Equality" OutputArgument="Exists" OutputMessageFormat="The Product page is launched after successful login" TakeScreenshotInCaseOfFailingAssertion="True" TakeScreenshotInCaseOfSucceedingAssertion="False">
+              <uta:VerifyControlAttribute.ActivityToTest>
+                <ActivityAction>
+                  <uma:ElementExists DelayAfter="{x:Null}" DelayBefore="{x:Null}" Timeout="{x:Null}" DisplayName="Element Exists" Exists="[Elementexists]" sap:VirtualizedContainerService.HintSize="333.6,116.8" sap2010:WorkflowViewState.IdRef="ElementExists_1" RequiresInitialization="False">
+                    <uma:ElementExists.Target>
+                      <umm:Target Accuracy="0.8" ContentHash="OeUlH1MPJE-gmx7Y38lPdQ" DesignTimeRectangle="9, 130, 120, 25" FriendlyName="Element Exists" FullSelector="&lt;mbl android:className='android.widget.TextView' text='PRODUCTS' /&gt;" FullSelectorArgument="&lt;mbl android:className='android.widget.TextView' text='PRODUCTS' /&gt;" FuzzyAccuracy="0.5" FuzzySelector="&lt;mbl android:className='android.widget.TextView' text='PRODUCTS' id='' accessibilityId='' check:text='PRODUCTS' /&gt;" FuzzySelectorArgument="&lt;mbl android:className='android.widget.TextView' text='PRODUCTS' id='' accessibilityId='' check:text='PRODUCTS' /&gt;" ImageBase64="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" InformativeScreenshot="4af1703b4f07730ae608ff19b211b06c.png" Occurence="0" Reference="Kh7g0JLPl0mO7N1GcjuODQ/EAfb06H4e0a18-no24GRVw" Text="PRODUCTS" />
+                    </uma:ElementExists.Target>
+                  </uma:ElementExists>
+                </ActivityAction>
+              </uta:VerifyControlAttribute.ActivityToTest>
+              <uta:VerifyControlAttribute.ArgumentsBridgeActivity>
+                <ActivityFunc x:TypeArguments="x:Object">
+                  <uta:ArgumentsBridge sap2010:WorkflowViewState.IdRef="ArgumentsBridge_1">
+                    <uta:ArgumentsBridge.Input>
+                      <InArgument x:TypeArguments="x:Object">
+                        <VariableValue x:TypeArguments="x:Object">
+                          <VariableValue.Variable>
+                            <Variable x:TypeArguments="x:Boolean" Name="_autogenerated_Exists" />
+                          </VariableValue.Variable>
+                        </VariableValue>
+                      </InArgument>
+                    </uta:ArgumentsBridge.Input>
+                  </uta:ArgumentsBridge>
+                </ActivityFunc>
+              </uta:VerifyControlAttribute.ArgumentsBridgeActivity>
+              <uta:VerifyControlAttribute.Expression>
+                <InArgument x:TypeArguments="x:Boolean">[True]</InArgument>
+              </uta:VerifyControlAttribute.Expression>
+            </uta:VerifyControlAttribute>
+          </Sequence>
+        </ActivityAction>
+      </uma:MobileDeviceConnection.Body>
+      <uma:MobileDeviceConnection.HttpHeaders>
+        <scg:Dictionary x:TypeArguments="x:String, Argument" />
+      </uma:MobileDeviceConnection.HttpHeaders>
+    </uma:MobileDeviceConnection>
+  </Sequence>
+</Activity>

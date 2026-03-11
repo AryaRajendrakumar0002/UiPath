@@ -1,0 +1,9 @@
+{
+  "issueKeyTestcaseValues": {},
+  "testManagerBasePath": "https://cloud.uipath.com/dfsgjk/defaulttenant/testmanager_",
+  "defaultProject": {
+    "id": "59212b42-050a-0000-b2fa-0b495289fd12",
+    "name": "Swag Lab Application",
+    "key": "SLA"
+  }
+}

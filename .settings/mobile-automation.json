@@ -1,0 +1,53 @@
+{
+  "GenerateCrossPlatformAttributes": false,
+  "GenerateSelectorsForInnerElements": true,
+  "Connections": [
+    {
+      "Name": "Pixel 5",
+      "Description": null,
+      "Url": " http://127.0.0.1:4723/ ",
+      "PlatformName": "Android",
+      "PlatformVersion": null,
+      "DeviceName": "emulator-5554",
+      "SingleInstance": null,
+      "WaitForPageUpdate": true,
+      "Capabilities": {},
+      "GeoLocation": null,
+      "LoggingModel": {
+        "LoggingEnabled": false,
+        "VideoRecordingEnabled": false,
+        "RecordingTimeLimit": 600,
+        "VideoQuality": 1,
+        "CollectScreenshot": 0,
+        "CollectPageSource": 0
+      },
+      "HttpHeaders": {},
+      "CvServer": null,
+      "CvApiKey": null,
+      "CvUseLocalServer": false,
+      "UseExistingSession": true
+    }
+  ],
+  "Applications": [
+    {
+      "$id": "1",
+      "Name": "SwagsLab",
+      "Description": null,
+      "Type": "App",
+      "Platforms": {
+        "Android": {
+          "Capabilities": {
+            "appActivity": "com.swaglabsmobileapp.MainActivity",
+            "appPackage": "com.swaglabsmobileapp"
+          },
+          "StartPage": null
+        }
+      }
+    }
+  ],
+  "NormalizeSliderValue": false,
+  "IdsMaxAllowedLength": 40,
+  "LogsPath": "%TEMP%\\UiPath Mobile Automation Logs",
+  "Variables": {},
+  "HttpHeaders": {}
+}
